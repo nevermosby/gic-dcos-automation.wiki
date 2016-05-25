@@ -123,7 +123,7 @@ ansible-playbook playbook.yml
 ```
 
 整个过程需要7-8分钟，然后你就可以enjoy DCOS了！！！
-![dcos-dashboard](images/dcos-dashboard.PNG)
+![dcos-dashboard](https://raw.githubusercontent.com/summerQLin/recommender/master/images/dcos-dashboard.PNG)
 
 ### 重点难点
 - 调用首都在线GIC的RESTful API创建完虚拟机后，需要获取虚拟机的公网和私网IP地址
