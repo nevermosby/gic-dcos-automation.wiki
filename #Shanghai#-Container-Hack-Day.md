@@ -179,15 +179,15 @@ n_node=m_a_node[1:]
 ```yaml
 - name: Restart server
   command: shutdown -r now "Reboot triggered by Ansible"
-  async: 0
+  async: 1
   poll: 0
   ignore_errors: true
 - name: Wait for server to back online
   local_action:
     wait_for
       host={{ inventory_hostname }}
-      port=22
-      delay=1
+      state=started
+      delay=30
       timeout=600
   sudo: false
 ```
