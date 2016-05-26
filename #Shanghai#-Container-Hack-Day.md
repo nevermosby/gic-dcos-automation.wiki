@@ -5,6 +5,8 @@ The Whale Pirates团队, 热衷Docker技术及应用的研究与探索。
 - [李文权@nevermosby](https://github.com/nevermosby)
 - [林箐@summerQLin](https://github.com/summerQLin)
 
+**Here we are again!**
+
 # 作品介绍
 前不久Mesosphere公司刚刚开源了他的基于Mesos的商业版Solution——DC/OS。
 作为非常关注Docker世界里前沿科技的The Whale Pirates，当然想要用它来make fun。
