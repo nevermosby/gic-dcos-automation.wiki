@@ -107,7 +107,7 @@ Spark Streaming, which is capable to process about 400,000 records per node per 
 ### 背景
 能够自动部署一套DCOS平台，对云服务提供商来说，可以吸引更多的用户来使用自己的产品。这个项目基于首都在线GIC服务，实现一套自动部署DCOS平台solution。
 
-这是一个48小时内完成的hack project！！！
+**这是一个48小时内完成的hack project！！！**
 
 ### 实现方式
 - 利用GIC提供的RESTful API创建多个虚拟机并等待其创建完毕
