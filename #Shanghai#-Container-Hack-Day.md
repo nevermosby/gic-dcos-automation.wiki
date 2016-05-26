@@ -109,7 +109,7 @@ Spark Streaming, which is capable to process about 400,000 records per node per 
 
 **这是一个48小时内完成的hack project！！！**
 
-*首都在线GIC+DCOS，历史上第一次碰撞从这里开始*
+**首都在线GIC+DCOS，历史上第一次碰撞从这里开始**
 
 ### 实现方式
 - 利用GIC提供的RESTful API创建多个虚拟机并等待其创建完毕
