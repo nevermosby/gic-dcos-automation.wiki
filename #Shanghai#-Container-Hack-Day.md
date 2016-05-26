@@ -109,6 +109,8 @@ Spark Streaming, which is capable to process about 400,000 records per node per 
 
 **这是一个48小时内完成的hack project！！！**
 
+*首都在线GIC+DCOS，历史上第一次碰撞从这里开始*
+
 ### 实现方式
 - 利用GIC提供的RESTful API创建多个虚拟机并等待其创建完毕
 - 为创建的虚拟机设置SSH登录，使用SSH key，取消密码登录。
@@ -124,7 +126,7 @@ Spark Streaming, which is capable to process about 400,000 records per node per 
 ansible-playbook playbook.yml
 ```
 
-整个过程需要7-8分钟，然后你就可以enjoy DCOS了！！！
+整个过程需要10分钟左右（根据网络带宽决定），然后你就可以enjoy DCOS了！！！
 ![dcos-dashboard](https://raw.githubusercontent.com/summerQLin/recommender/master/images/dcos-dashboard.PNG)
 
 ### 重点难点
@@ -212,6 +214,11 @@ n_node=m_a_node[1:]
   with_items:
     - docker.conf # its content is like "ExecStart=/usr/bin/docker daemon --storage-driver=overlay -H fd://"
 ```
+
+### TODO
+- integrate DCOS CLI tool
+- improve code quality
+- maintain
 
 ## One more thing, Docker Machine is coming to GIC
 通过开发在GIC上自动化部署DCOS，熟悉了GIC的API，准备给GIC贡献一个Docker Machine的Plugin。
