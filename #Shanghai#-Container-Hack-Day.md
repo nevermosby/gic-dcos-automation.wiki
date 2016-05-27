@@ -122,6 +122,8 @@ Spark Streaming, which is capable to process about 400,000 records per node per 
 
 **首都在线GIC+DCOS，历史上第一次碰撞从这里开始**
 
+**[Demo Video](http://v.youku.com/v_show/id_XMTU4NjAyMjgxNg==.html)**
+
 ### 实现方式
 - 利用GIC提供的RESTful API创建多个虚拟机并等待其创建完毕
 - 为创建的虚拟机设置SSH登录，使用SSH key，取消密码登录。
