@@ -24,11 +24,11 @@ Docker registry 支持把push, pull的events发送给Webhook，这个被称作 r
 
 ### DCOS Cluster on GIC
 
-![dcos-cluster](https://raw.githubusercontent.com/nevermosby/gic-dcos-automation/master/dcos-cluster.PNG)
+![dcos-cluster](https://raw.githubusercontent.com/nevermosby/gic-dcos-automation/master/images/dcos-cluster.PNG)
 
 ### DCOS for project
 
-![dcos-project](https://raw.githubusercontent.com/nevermosby/gic-dcos-automation/master/dcos-go-ex.PNG)
+![dcos-project](https://raw.githubusercontent.com/nevermosby/gic-dcos-automation/master/images/dcos-go-ex.PNG)
 
 
 ### Elasticsearch与Spark的整合
